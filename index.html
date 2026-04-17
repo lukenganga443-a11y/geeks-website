@@ -5,10 +5,18 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- logo -->
     <header>
-        <h1>welcome to moringacon 2026</h1>
+        <a href="/">  
+            <h1>welcome to moringacon 2026</h1>
         <p>ultimate tech and programming conference</p>
-    </header>
+
+
+
+        </a>
+
+ </header>
+ 
 <!-- navigation bar -->
     <nav>
         <a href="#about">about the event 
@@ -18,13 +26,13 @@
     </a>
     </nav>
 <!-- about section -->
- <section> 
+ <section id="about"> 
     <h2 id="about">about the event</h2>
     <p>moringacon 2026 brings together in programming, tech and innovation. It is the premier conference for tech enthusiasts, developers, and industry leaders. join us for three days of insightful talks, hands-on workshops, and networking opportunities with the brightest minds in technology.</p>
- </section>
+ </section id="about">
 
-        <!--schedule section -->
-        <section>
+        <!--schedule section-->
+        <section id="schedule">
             <h2>event schedule</h2>
             <!-- the schedule table -->
              <table>
@@ -71,7 +79,7 @@
         </section>
 
 <!-- speakers section -->
-        <section>
+        <section id="speakers">
             <h2 >speakers</h2>
             <ul>
                 <li><strong>Dr.Mike:</strong>
@@ -84,9 +92,24 @@
         </section>
 
         <!-- contact section -->
-        <section>
+        <section id="contact">
             <h2 id="contact">contact us</h2>
             <p>have questions or need more information? feel free to reach out to us!</p>
+            <!-- contact form -->
+             <form>
+                <label for=" full-name">name:</label><br>
+                <br><input type="text" id="full-name" name="full-name"><br>
+
+                <!-- email input -->
+                <label for="email">email:</label><br>
+                <br><input type="email" id="email" name="email" ></br>
+
+                <!-- message input -->
+                <label for="message">message:</label><br>
+                 <br><textarea id="message" name="message" rows="4" cols="50"></textarea><br>
+                <button type="submit">send message</button>
+
+             </form>
         </section>
 
 </body>
